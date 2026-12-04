@@ -12,62 +12,15 @@
   <a href="mailto:hello@pedrofelippe.com"><img src="https://img.shields.io/badge/Email-hello@pedrofelippe.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=pefelippe&color=6366f1&style=flat-square&label=profile+views" />
-
 </div>
 
 ---
 
 ## 👋 About me
 
-I'm a **full-stack engineer with 6 years of experience**, working mostly with **React, TypeScript and Node**. I own the whole lifecycle: UIs, databases, auth, caching, cloud integrations, GraphQL, background jobs, containers, automated tests and **AI integrations**.
+Full-stack engineer with about 6 years of experience building B2B products for US startups, mostly with React, TypeScript and Node.js. I like to own a feature from the first conversation with Product or a customer all the way to release, and to figure out what should be built before deciding how. I also integrate LLMs into products and use AI tools to automate my own development workflow, including AI agents for code review and testing.
 
-```ts
-const pedro = {
-  role: "Full-stack Engineer",
-  experience: "6+ years",
-  basedIn: "Brazil 🇧🇷",
-  mainStack: ["React", "TypeScript", "Node"],
-  currentlyBuilding: "Caveguy: an AI assistant for your money, schedule and workouts",
-  interests: ["LLM agents", "automation", "developer tooling"],
-  motto: "Get things done. Automate the boring stuff.",
-  openTo: "Chatting about tech, AI or a hard new problem 💬",
-};
-```
-
-## 🛠️ Tech stack
-
-<table align="center">
-  <tr>
-    <td align="center" width="140"><b>🎨 Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,html,css" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>⚙️ Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,graphql,python" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🗄️ Data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>☁️ Infra</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,aws,vercel,githubactions,git" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🧪 Testing</b></td>
-    <td><img src="https://skillicons.dev/icons?i=jest,vitest" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>🤖 AI</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
-      <img src="https://img.shields.io/badge/Anthropic_API-191919?style=for-the-badge&logo=anthropic&logoColor=white" />
-      <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge" />
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-    </td>
-  </tr>
-</table>
+Based in Fortaleza, Brazil, working remotely with US teams.
 
 ## 🚀 Featured projects
 
