@@ -1,32 +1,22 @@
-<div align="center">
+### Pedro Felippe
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=180&section=header&text=Pedro%20Felippe&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-stack%20Engineer%20%E2%80%A2%20React%20%E2%80%A2%20TypeScript%20%E2%80%A2%20Node%20%E2%80%A2%20AI&descAlignY=58&descSize=16" />
+Full-stack engineer. I've spent about 6 years building B2B products for US startups, working remotely from Fortaleza, Brazil.
 
-<p>
-  <a href="https://pedrofelippe.com"><img src="https://img.shields.io/badge/Website-pedrofelippe.com-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/pedro-felippe"><img src="https://img.shields.io/badge/LinkedIn-pedro--felippe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:hello@pedrofelippe.com"><img src="https://img.shields.io/badge/Email-hello@pedrofelippe.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+I take features from the first conversation with a customer through to production, across frontend, backend and the LLM work in between. Right now I own the integrations at Aline, an AI contract management platform.
 
-</div>
+**Stack:** TypeScript, React, Next.js, Node.js, GraphQL, PostgreSQL, AWS, Claude API
 
----
+#### Selected work
 
-## 👋 About me
+- **[Grammish](https://github.com/pefelippe/grammish)**: spelling and grammar fixes in any Windows app, in English and Portuguese. The model runs locally through llama.cpp, so text never leaves the machine. Built with Tauri, Rust and React.
+- **[Caveguy](https://github.com/pefelippe/Caveguy)**: an AI assistant for money, schedule and workouts, over the web and WhatsApp. Uses Claude API agents, Express, Drizzle and PostgreSQL in a Turborepo monorepo.
+- **[Spotify Clone](https://github.com/pefelippe/Spotify)**: my take-home for Magazine Luiza's engineering process, which I passed. Built on the Spotify Web API and Web Playback SDK, with an installable PWA and Playwright end-to-end tests.
+- **[Scrible](https://github.com/pefelippe/Scrible)**: visit notes for home healthcare clinicians, transcribed and linked to patient records.
 
-Full-stack engineer with about 6 years of experience building B2B products for US startups, mostly with React, TypeScript and Node.js. I like to own a feature from the first conversation with Product or a customer all the way to release, and to figure out what should be built before deciding how. <br>I also integrate LLMs into products and use AI tools to automate my own development workflow, including AI agents for code review and testing.
+#### Tooling
 
-Based in Fortaleza, Brazil, working remotely with US teams.
+- **[feature-showcase](https://github.com/pefelippe/feature-showcase)**: a Claude Code skill that records a narrated, subtitled demo of a branch with Playwright and hands it off for the pull request.
 
-## 🚀 Featured projects
+I also maintain private Claude Code skills that take a branch to a green PR, answer review comments and draft QA plans.
 
-| Project | What it does | Stack |
-|---|---|---|
-| 🦴 **[Caveguy](https://github.com/pefelippe/Caveguy)** | AI personal assistant: send a message and Brutus handles your money, schedule and workouts | TypeScript · AI |
-| 🩺 **[Scrible](https://github.com/pefelippe/Scrible)** | AI-enhanced visit notes for home healthcare clinicians, with transcription linked to patient records | TypeScript · AI |
-| ✍️ **[grammish](https://github.com/pefelippe/grammish)** | AI English writing assistant that checks what you type in any app | TypeScript · AI |
-| 🎬 **[feature-showcase](https://github.com/pefelippe/feature-showcase)** | Claude skill that generates screenshots and voice-over videos of your features | JavaScript · Claude |
-| 🛒 **[MeuPedido](https://github.com/pefelippe/MeuPedido)** | Give your store an online presence without expensive fees | TypeScript · React |
-| 🎨 **[ZapUI](https://github.com/pefelippe/ZapUI)** | My own design system | TypeScript · React |
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:0f172a&height=100&section=footer" />
+[pedrofelippe.com](https://pedrofelippe.com) · [LinkedIn](https://linkedin.com/in/pedro-felippe) · hello@pedrofelippe.com
