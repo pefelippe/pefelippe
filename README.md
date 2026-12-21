@@ -1,22 +1,33 @@
-### Pedro Felippe
+# Pedro Felippe
 
-Full-stack engineer. I've spent about 6 years building B2B products for US startups, working remotely from Fortaleza, Brazil.
+**Forward Deployed Engineer.** I work next to the people who have the problem, then ship the code into the systems their business already runs on.
 
-I take features from the first conversation with a customer through to production, across frontend, backend and the LLM work in between. Right now I own the integrations at Aline, an AI contract management platform.
+About 6 years building B2B products, mostly for US startups. Based in Fortaleza, Brazil, working remotely.
 
-**Stack:** TypeScript, React, Next.js, Node.js, GraphQL, PostgreSQL, AWS, Claude API
+[Website](https://www.pedrofelippe.com) · [LinkedIn](https://www.linkedin.com/in/pedro-felippe/) · [hello@pedrofelippe.com](mailto:hello@pedrofelippe.com) · [Book a call](https://cal.com/pedro-felippe-nh7iza/30min)
 
-#### Selected work
+## Experience
 
-- **[Grammish](https://github.com/pefelippe/grammish)**: spelling and grammar fixes in any Windows app, in English and Portuguese. The model runs locally through llama.cpp, so text never leaves the machine. Built with Tauri, Rust and React.
-- **[Caveguy](https://github.com/pefelippe/Caveguy)**: an AI assistant for money, schedule and workouts, over the web and WhatsApp. Uses Claude API agents, Express, Drizzle and PostgreSQL in a Turborepo monorepo.
-- **[Spotify Clone](https://github.com/pefelippe/Spotify)**: my take-home for Magazine Luiza's engineering process, which I passed. Built on the Spotify Web API and Web Playback SDK, with an installable PWA and Playwright end-to-end tests.
-- **[Scrible](https://github.com/pefelippe/Scrible)**: visit notes for home healthcare clinicians, transcribed and linked to patient records.
+**Aline**, AI contract management · *Oct 2025 – Present*<br>
+I own the integrations with customers' business systems: two-way Salesforce and HubSpot sync on Temporal, HRIS and file storage. I also built and launched the company's first public API, in GraphQL.
 
-#### Tooling
+**Savant Labs**, AI data automation · *Aug 2024 – Oct 2025*<br>
+Built the visual workflow canvas, plus the backend for AI agents that extract structured data from images and documents.
+
+**Fetchly Labs**, software house for US clients · *Dec 2023 – Aug 2024*<br>
+Took web and mobile products from scoping to production, working directly with clients.
+
+**Atlântico**, HP's global apps · *Dec 2020 – Dec 2023*<br>
+Built the HP Remote System Management frontend from scratch and integrated the HP App's React and TypeScript microfrontends with backend services.
+
+## Stack
+
+- **Frontend:** React, TypeScript, Next.js, Tailwind CSS
+- **Backend:** Node.js, GraphQL, PostgreSQL, Temporal, AWS
+- **AI and testing:** Claude API, Claude Code, Playwright, Vitest
+
+## Tooling
 
 - **[feature-showcase](https://github.com/pefelippe/feature-showcase)**: a Claude Code skill that records a narrated, subtitled demo of a branch with Playwright and hands it off for the pull request.
 
 I also maintain private Claude Code skills that take a branch to a green PR, answer review comments and draft QA plans.
-
-[pedrofelippe.com](https://pedrofelippe.com) · [LinkedIn](https://linkedin.com/in/pedro-felippe) · hello@pedrofelippe.com
