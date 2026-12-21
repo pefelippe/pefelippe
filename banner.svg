@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
+  <title id="t">Pedro Felippe, Forward Deployed Engineer</title>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .wire { fill: none; stroke: #30363d; stroke-width: 2; }
+    .pulse { fill: none; stroke: #58a6ff; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 8 92; animation: flow 4s linear infinite; }
+    .back { animation-direction: reverse; }
+    .node { fill: #161b22; stroke: #30363d; stroke-width: 2; }
+    .label { fill: #c9d1d9; font-size: 20px; text-anchor: middle; }
+    .ring { fill: none; stroke: #58a6ff; stroke-width: 2; opacity: .35; animation: breathe 4s ease-in-out infinite; }
+    @keyframes flow { to { stroke-dashoffset: -100; } }
+    @keyframes breathe { 50% { opacity: .9; } }
+    @media (prefers-reduced-motion: reduce) { .pulse, .ring { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="1198" height="298" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="64" y="150" font-size="68" font-weight="600" fill="#f0f6fc">Pedro Felippe</text>
+  <text x="66" y="200" font-size="30" fill="#8b949e">Forward Deployed Engineer</text>
+  <g class="wire">
+    <path d="M860 60 C960 60 960 150 1050 150"/>
+    <path d="M860 120 C950 120 960 150 1050 150"/>
+    <path d="M860 180 C950 180 960 150 1050 150"/>
+    <path d="M860 240 C960 240 960 150 1050 150"/>
+  </g>
+  <path class="pulse" pathLength="100" d="M860 60 C960 60 960 150 1050 150"/>
+  <path class="pulse back" pathLength="100" style="animation-delay:-1.2s" d="M860 120 C950 120 960 150 1050 150"/>
+  <path class="pulse" pathLength="100" style="animation-delay:-2.1s" d="M860 180 C950 180 960 150 1050 150"/>
+  <path class="pulse back" pathLength="100" style="animation-delay:-3s" d="M860 240 C960 240 960 150 1050 150"/>
+  <rect class="node" x="740" y="39" width="120" height="42" rx="8"/><text class="label" x="800" y="67">CRM</text>
+  <rect class="node" x="740" y="99" width="120" height="42" rx="8"/><text class="label" x="800" y="127">HRIS</text>
+  <rect class="node" x="740" y="159" width="120" height="42" rx="8"/><text class="label" x="800" y="187">Files</text>
+  <rect class="node" x="740" y="219" width="120" height="42" rx="8"/><text class="label" x="800" y="247">API</text>
+  <circle class="node" cx="1090" cy="150" r="40"/>
+  <circle class="ring" cx="1090" cy="150" r="48"/>
+  <text class="label" x="1090" y="158" style="font-size:24px;font-weight:600">&lt;/&gt;</text>
+</svg>

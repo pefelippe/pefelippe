@@ -1,6 +1,6 @@
-# Pedro Felippe
+<img src="banner.svg" alt="Pedro Felippe, Forward Deployed Engineer" width="100%">
 
-**Forward Deployed Engineer.** I work next to the people who have the problem, then ship the code into the systems their business already runs on.
+I work next to the people who have the problem, then ship the code into the systems their business already runs on.
 
 About 6 years building B2B products, mostly for US startups. Based in Fortaleza, Brazil, working remotely.
 
